@@ -365,9 +365,9 @@ int ClassWeapons[CLASSCOUNT][9][MAXSTEALABLEWEPS] =
         {"Painkiller_Tarot_GoldGiver"},
     },
     { // Unreal
-        {"Unreal_Duster"},
-        {"Unreal_GESBioRifle"},
+        {""},
         {"Unreal_Rifle"},
+        {""},
         {"Unreal_ASMDShockRifle"},
         {"Unreal_FlakCannon"},
         {"Unreal_Stinger"},
