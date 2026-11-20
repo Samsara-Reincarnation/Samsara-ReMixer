@@ -172,6 +172,11 @@ Doom:
 
 * Fixed the Icon of Sin's spawn cubes telefragging mancubus, arachnotron, baron of hell, and arch-vile spawners.
 
+Chex Quest 3:
+
+! Monsters that spawn in the Armored Flemoidus Bipedicus spawn slot now have 33.3% additional health.
+! Monsters that spawn in the Flemoidus Stridicus spawn slot now have 50% additional health.
+
 Heretic:
 
 ! Monsters that spawn in the Gargoyle spawn slot now have 66.6% of their original health.

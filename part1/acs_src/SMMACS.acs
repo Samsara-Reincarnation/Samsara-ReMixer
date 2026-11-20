@@ -179,6 +179,14 @@ function void adjustMonsterHealth(int monSlot)
 {
 	switch(monSlot)
 	{
+		// Increase armored bipedicus monster health by 33%
+		case 27:
+			SetActorProperty(0,APROP_Health,max(1,FixedMul(GetActorProperty(0,APROP_Health),1.333)));
+			break;
+		// Increase stridicus monster health by 50%
+		case 28:
+			SetActorProperty(0,APROP_Health,max(1,FixedMul(GetActorProperty(0,APROP_Health),1.50)));
+			break;
 		// Reduce gargoyle monster health by 33%
 		case 38:
 			SetActorProperty(0,APROP_Health,max(1,FixedMul(GetActorProperty(0,APROP_Health),0.666)));
