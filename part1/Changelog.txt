@@ -70,8 +70,7 @@ Quake I:
 
 Rise of the Triad:
 
-* Fixed lightning guards being unable to take loadout and altclass weapons.
-- When playing Doom 64 CE, lightning guards can no longer take away Doom 64 Guy's Unmaker due to it being a separate pickup there.
+* Fixed lightning guards being unable to take loadout and altclass weapons. The exception to this rule is Doom 64 Guy's Unmaker when playing Doom 64 CE due to it being a separate pickup there.
 + Lightning guards can now take away Stronghold Doomguy's homing rocket launcher and plasma repeater, Totenkopf B.J.'s flamethrower, portable MG42, and scoped Kar98k, and the Half-Life characters' long jump module and barnacle grapple.
 * Fixed the alternate lightning guards and alternate strike team using the wrong sounds when killed by both Bonds' vehicles (direct collision) and RTCW B.J.'s flamethrower.
 
