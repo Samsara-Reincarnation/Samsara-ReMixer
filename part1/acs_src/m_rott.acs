@@ -158,7 +158,7 @@ Script "LightningGuardSteal" (int action) // Lightning Guard steal script. Trust
 
 					for(int j2 = 0; j2 < MAXSTEALABLEWEPS; j2++)
 					{
-						if(CheckInventory(ClassWeapons[i][j1][j2]) == true)
+						if(CheckInventory(ClassWeapons[i][j1][j2]))
 						{
 							if ((!StrICmp(ClassWeapons[i][j1][j2], " Unmaker ") && indoom64ce) ||
                                 (!StrICmp(ClassWeapons[i][j1][j2], "Automatic Shotgun") && instronghold) ||
