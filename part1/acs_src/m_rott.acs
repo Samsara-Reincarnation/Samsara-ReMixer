@@ -160,14 +160,14 @@ Script "LightningGuardSteal" (int action) // Lightning Guard steal script. Trust
 					{
 						if(CheckInventory(ClassWeapons[i][j1][j2]) == true)
 						{
-							if (!StrICmp(ClassWeapons[i][j1][j2], " Unmaker ") && indoom64ce ||
-                                !StrICmp(ClassWeapons[i][j1][j2], "Automatic Shotgun") && instronghold ||
-                                !StrICmp(ClassWeapons[i][j1][j2], " Flamer ") && instronghold ||
-                                !StrICmp(ClassWeapons[i][j1][j2], "Land Mine Layer") && instronghold ||
-                                !StrICmp(ClassWeapons[i][j1][j2], "Stunner Rifle") && instronghold ||
-                                !StrICmp(ClassWeapons[i][j1][j2], "Pyro Cannon") && instronghold ||
-                                !StrICmp(ClassWeapons[i][j1][j2], "Homing Rocket Launcher") && instronghold ||
-                                !StrICmp(ClassWeapons[i][j1][j2], "Plasma Repeater") && instronghold)
+							if ((!StrICmp(ClassWeapons[i][j1][j2], " Unmaker ") && indoom64ce) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Automatic Shotgun") && instronghold) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], " Flamer ") && instronghold) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Land Mine Layer") && instronghold) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Stunner Rifle") && instronghold) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Pyro Cannon") && instronghold) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Homing Rocket Launcher") && instronghold) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Plasma Repeater") && instronghold))
 							{ SetResultValue(0); }
 							else
 							{
@@ -203,16 +203,16 @@ Script "LightningGuardSteal" (int action) // Lightning Guard steal script. Trust
 
 					for(int l2 = 0; l2 < MAXSTEALABLEWEPS; l2++)
 					{
-						if(CheckInventory(ClassWeapons[k][l1][l2]) == true)
+						if(CheckInventory(ClassWeapons[k][l1][l2]))
 						{
-							if (!StrICmp(ClassWeapons[k][l1][l2], " Unmaker ") && indoom64ce ||
-                                !StrICmp(ClassWeapons[k][l1][l2], "Automatic Shotgun") && instronghold ||
-                                !StrICmp(ClassWeapons[k][l1][l2], " Flamer ") && instronghold ||
-                                !StrICmp(ClassWeapons[k][l1][l2], "Land Mine Layer") && instronghold ||
-                                !StrICmp(ClassWeapons[k][l1][l2], "Stunner Rifle") && instronghold ||
-                                !StrICmp(ClassWeapons[k][l1][l2], "Pyro Cannon") && instronghold ||
-                                !StrICmp(ClassWeapons[k][l1][l2], "Homing Rocket Launcher") && instronghold ||
-                                !StrICmp(ClassWeapons[k][l1][l2], "Plasma Repeater") && instronghold)
+							if ((!StrICmp(ClassWeapons[k][l1][l2], " Unmaker ") && indoom64ce) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Automatic Shotgun") && instronghold) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], " Flamer ") && instronghold) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Land Mine Layer") && instronghold) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Stunner Rifle") && instronghold) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Pyro Cannon") && instronghold) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Homing Rocket Launcher") && instronghold) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Plasma Repeater") && instronghold))
 							{}
 							else
 							{
@@ -220,14 +220,14 @@ Script "LightningGuardSteal" (int action) // Lightning Guard steal script. Trust
 								{
 									for(int l3 = 0; l3 < MAXSTEALABLESLOTS; l3++)
 									{
-										if (!StrICmp(SlotDummies[l1][l3], "Doom64_IHaveUnmaker") && indoom64ce ||
-											!StrICmp(SlotDummies[l1][l3], "DGStrHasAutoShotgun") && instronghold ||
-											!StrICmp(SlotDummies[l1][l3], "DGStrHasFlamethrower") && instronghold ||
-											!StrICmp(SlotDummies[l1][l3], "DGStrHasLandMines") && instronghold ||
-											!StrICmp(SlotDummies[l1][l3], "DGStrHasStunnerRifle") && instronghold ||
-											!StrICmp(SlotDummies[l1][l3], "DGStrHasPyroCannon") && instronghold ||
-											!StrICmp(SlotDummies[l1][l3], "DGStrHasHomingRocketLauncher") && instronghold ||
-											!StrICmp(SlotDummies[l1][l3], "DGStrHasPlasmaRepeater") && instronghold)
+										if ((!StrICmp(SlotDummies[l1][l3], "Doom64_IHaveUnmaker") && indoom64ce) ||
+											(!StrICmp(SlotDummies[l1][l3], "DGStrHasAutoShotgun") && instronghold) ||
+											(!StrICmp(SlotDummies[l1][l3], "DGStrHasFlamethrower") && instronghold) ||
+											(!StrICmp(SlotDummies[l1][l3], "DGStrHasLandMines") && instronghold) ||
+											(!StrICmp(SlotDummies[l1][l3], "DGStrHasStunnerRifle") && instronghold) ||
+											(!StrICmp(SlotDummies[l1][l3], "DGStrHasPyroCannon") && instronghold) ||
+											(!StrICmp(SlotDummies[l1][l3], "DGStrHasHomingRocketLauncher") && instronghold) ||
+											(!StrICmp(SlotDummies[l1][l3], "DGStrHasPlasmaRepeater") && instronghold))
 										{}
 										else { TakeInventory(SlotDummies[l1][l3], 0x7FFFFFFF); }
 									}
