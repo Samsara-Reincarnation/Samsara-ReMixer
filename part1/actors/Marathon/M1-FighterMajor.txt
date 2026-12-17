@@ -446,6 +446,24 @@ ACTOR M1FighterMajor : SamsaraMonsterMarathonAlien
 			M_H3 I 2 A_CheckFloor("DeusXDeath4")
 			TNT1 A -1 A_Jump(256,"DeusXDeath3")
 			wait
+		XDeathForKingpinThug2:
+			M_H3 I 6
+			TNT1 A -1 A_Jump(256,"XDeathForKingpinThug3")
+			Wait
+		XDeathForKingpinThug3:
+			M_H3 IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII 2 A_JumpIf(momx < 0.8 && momy < 0.8 && momz == 0, "XDeathForKingpinThug4")
+			M_H3 I 2 A_CheckFloor("XDeathForKingpinThug4")
+			TNT1 A -1 A_Jump(256,"XDeathForKingpinThug3")
+			Wait
+		XDeathForJohnMullins2:
+			M_H3 I 6
+			TNT1 A -1 A_Jump(256,"XDeathForJohnMullins3")
+			Wait
+		XDeathForJohnMullins3:
+			M_H3 IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII 2 A_JumpIf(momx < 0.8 && momy < 0.8 && momz == 0, "XDeathForJohnMullins4")
+			M_H3 I 2 A_CheckFloor("XDeathForJohnMullins4")
+			TNT1 A -1 A_Jump(256,"XDeathForJohnMullins3")
+			Wait
 	}
 }
 
