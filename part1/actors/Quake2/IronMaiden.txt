@@ -474,7 +474,7 @@ actor Q2IronMaiden_ShrinkEffect : Q2IronMaiden
 	}
 }
 
-actor IronMaidenRocket : Q2Rocket 
+actor IronMaidenRocket : Q2RocketEnemy
 { 
     Speed 15 
     Damage (10)

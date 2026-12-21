@@ -1220,3 +1220,16 @@ model SpiderMastermind64Laser2
 	FrameIndex 64UL A 0 0
 	FrameIndex 64UL B 0 0
 }
+
+Model Q2RocketEnemy
+{
+	Path "Models/Quake2/Rocket"
+	Skin 0 "Rocket.png"
+	Model 0 "Rocket.md2"
+	PITCHFROMMOMENTUM
+	Scale 1.5 1.5 1.5
+	ROTATING
+	Rotation-Speed 3
+	Rotation-Vector 1 0 0
+	FrameIndex MIS1 A 0 0
+}
