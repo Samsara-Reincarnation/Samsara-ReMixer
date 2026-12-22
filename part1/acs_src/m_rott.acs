@@ -167,7 +167,8 @@ Script "LightningGuardSteal" (int action) // Lightning Guard steal script. Trust
                                 (!StrICmp(ClassWeapons[i][j1][j2], "Stunner Rifle") && instronghold) ||
                                 (!StrICmp(ClassWeapons[i][j1][j2], "Pyro Cannon") && instronghold) ||
                                 (!StrICmp(ClassWeapons[i][j1][j2], "Homing Rocket Launcher") && instronghold) ||
-                                (!StrICmp(ClassWeapons[i][j1][j2], "Plasma Repeater") && instronghold))
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Plasma Repeater") && instronghold) ||
+                                (!StrICmp(ClassWeapons[i][j1][j2], "Stronghold_DemonSkull") && instronghold))
 							{ SetResultValue(0); }
 							else
 							{
@@ -212,7 +213,8 @@ Script "LightningGuardSteal" (int action) // Lightning Guard steal script. Trust
                                 (!StrICmp(ClassWeapons[k][l1][l2], "Stunner Rifle") && instronghold) ||
                                 (!StrICmp(ClassWeapons[k][l1][l2], "Pyro Cannon") && instronghold) ||
                                 (!StrICmp(ClassWeapons[k][l1][l2], "Homing Rocket Launcher") && instronghold) ||
-                                (!StrICmp(ClassWeapons[k][l1][l2], "Plasma Repeater") && instronghold))
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Plasma Repeater") && instronghold) ||
+                                (!StrICmp(ClassWeapons[k][l1][l2], "Stronghold_DemonSkull") && instronghold))
 							{}
 							else
 							{

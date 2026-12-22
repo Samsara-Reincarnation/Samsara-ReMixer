@@ -555,7 +555,7 @@ Actor Q2Widow2 : Q2SoldierBase {
 	}
 }	
 
-Actor Q2Widow_Disruptor : Q2Rocket
+Actor Q2Widow_Disruptor : Q2RocketEnemy
 {
 	Speed 20
 	Damage (20)

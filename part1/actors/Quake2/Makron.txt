@@ -20,7 +20,6 @@ Actor Q2Makron : Q2BossBase
 	PainChance "BFG", 20
 	PainChance "BFGSplash", 5
 	PainChance "ShrinkerDMG", 0
-	DamageFactor "BFGSplash", 0.5
 	DamageFactor "BFGSplash", 0.33
 	Mass 3000
 	Radius 40

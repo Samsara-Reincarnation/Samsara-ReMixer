@@ -454,7 +454,25 @@ ACTOR FighterMinor : SamsaraMonsterMarathonAlien
 			FIMI KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK 2 A_JumpIf(momx < 0.8 && momy < 0.8 && momz == 0, "DeusXDeath4")
 			FIMI K 2 A_CheckFloor("DeusXDeath4")
 			TNT1 A -1 A_Jump(256,"DeusXDeath3")
-			wait	
+			wait
+		XDeathForKingpinThug2:
+			FIMI K 6
+			TNT1 A -1 A_Jump(256,"XDeathForKingpinThug3")
+			Wait
+		XDeathForKingpinThug3:
+			FIMI KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK 2 A_JumpIf(momx < 0.8 && momy < 0.8 && momz == 0, "XDeathForKingpinThug4")
+			FIMI K 2 A_CheckFloor("XDeathForKingpinThug4")
+			TNT1 A -1 A_Jump(256,"XDeathForKingpinThug3")
+			Wait
+		XDeathForJohnMullins2:
+			FIMI K 6
+			TNT1 A -1 A_Jump(256,"XDeathForJohnMullins3")
+			Wait
+		XDeathForJohnMullins3:
+			FIMI KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK 2 A_JumpIf(momx < 0.8 && momy < 0.8 && momz == 0, "XDeathForJohnMullins4")
+			FIMI K 2 A_CheckFloor("XDeathForJohnMullins4")
+			TNT1 A -1 A_Jump(256,"XDeathForJohnMullins3")
+			Wait
 	}
 }
 
