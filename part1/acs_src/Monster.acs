@@ -49,7 +49,7 @@ int ClassWeapons[CLASSCOUNT][9][MAXSTEALABLEWEPS] =
         {""},
         {"Homing Rocket Launcher"},
         {"Plasma Repeater"},
-        {" Shotgun "},
+        {" Shotgun ", "Stronghold_BloodBane"},
         {"Super Shotgun", "ComplexDoom_AssaultShotgun", "Automatic Shotgun"},
         {" Chaingun ", " Machine Gun ", " Flamer "},
         {"Rocket Launcher", "Land Mine Layer"},
