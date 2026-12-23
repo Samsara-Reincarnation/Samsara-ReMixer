@@ -54,7 +54,7 @@ int ClassWeapons[CLASSCOUNT][9][MAXSTEALABLEWEPS] =
         {" Chaingun ", " Machine Gun ", " Flamer "},
         {"Rocket Launcher", "Stronghold_Hellstaff", "Land Mine Layer"},
         {"Plasma Rifle", " Incinerator ", "Stronghold_HellforgeCannon", "Stunner Rifle"},
-        {"B.F.G. 9000", "B.F.G. 2704", "Calamity Blade", " Unmaker ", "Pyro Cannon"},
+        {"B.F.G. 9000", "B.F.G. 2704", "Calamity Blade", "Stronghold_SoulReaver", " Unmaker ", "Pyro Cannon"},
     },
     { // Chex Quest
         {""},

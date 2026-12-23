@@ -13,6 +13,7 @@ ACTOR Wraith3 : Wraith2
     DamageFactor "ZorchPistol", 1.0
     DamageFactor "StrifePistol", 1.0
     DamageFactor "Wraithverge", 1.0
+    DamageFactor "DoomDamageTypeSoul", 1.0
     DamageFactor "Normal", 1.0
 	DamageFactor "DoomDamageType", 1.0
 	DamageFactor "DoomDamageTypeStunner", 1.0
@@ -267,6 +268,7 @@ ACTOR WraithBuried3 : WraithBuried2
     DamageFactor "ZorchPistol", 1.0
     DamageFactor "StrifePistol", 1.0
     DamageFactor "Wraithverge", 1.0
+    DamageFactor "DoomDamageTypeSoul", 1.0
     DamageFactor "Normal", 1.0
 	DamageFactor "DoomDamageType", 1.0
 	DamageFactor "DoomDamageTypeStunner", 1.0

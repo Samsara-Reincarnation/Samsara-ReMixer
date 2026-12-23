@@ -12,6 +12,7 @@ ACTOR Demon1C : Demon1B
     DamageFactor "ZorchPistol", 1
     DamageFactor "StrifePistol", 1
     DamageFactor "Wraithverge", 1.0
+    DamageFactor "DoomDamageTypeSoul", 1.0
     DamageFactor "Normal", 1.0
 	DamageFactor "DoomDamageType", 1.0
 	DamageFactor "DoomDamageTypeStunner", 1.0
@@ -307,6 +308,7 @@ ACTOR Demon2C : Demon2B
     DamageFactor "ZorchPistol", 1
     DamageFactor "StrifePistol", 1
     DamageFactor "Wraithverge", 1.0
+    DamageFactor "DoomDamageTypeSoul", 1.0
     DamageFactor "Normal", 1.0
 	DamageFactor "DoomDamageType", 1.0
 	DamageFactor "DoomDamageTypeStunner", 1.0

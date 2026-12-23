@@ -13,6 +13,7 @@ ACTOR FighterBoss3 : SamsaraMonsterRemixFighterBoss
     DamageFactor "ZorchPistol", 1.0
     DamageFactor "StrifePistol", 1.0
     DamageFactor "Wraithverge", 1.0
+    DamageFactor "DoomDamageTypeSoul", 1.0
     DamageFactor "Normal", 1.0
     DamageFactor "DragonClaw", 1.0
     DamageFactor "Mace", 1.0
