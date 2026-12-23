@@ -47,7 +47,7 @@ int ClassWeapons[CLASSCOUNT][9][MAXSTEALABLEWEPS] =
 {
     { // Doom
         {""},
-        {"Homing Rocket Launcher"},
+        {"Homing Rocket Launcher", "Stronghold_DoubleGrenadeLauncher"},
         {"Plasma Repeater", "Stronghold_DemonSkull"},
         {" Shotgun ", "Stronghold_BloodBane"},
         {"Super Shotgun", "Stronghold_DemonShredder", "ComplexDoom_AssaultShotgun", "Automatic Shotgun"},
